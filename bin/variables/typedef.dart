@@ -1,0 +1,7 @@
+void main(){
+  add(a, b) => a + b;
+    print('Add result: ${add(5, 7)}');
+}
+
+//typedef example
+typedef AddOperation = int Function(int a, int b);
